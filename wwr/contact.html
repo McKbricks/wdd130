@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+      content="Contact Racing Rapids with questions about rafting trips, reservations, or our website.">
+    <meta name="author" content="Brantley McKnight">
+    <title>Contact Us | Racing Rapids</title>
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+    <header>
+        <img src="images/logo.png" alt="Rafting logo blue and green." width="120">
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trips.html">Trips</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contact-page">
+        <h1>Racing Rapids</h1>
+
+        <address>422 Kan Creek Blvd,
+            Moab, UT 84532<br>
+            <a href="tel:+14355550134">(435) 555-0134</a><br>
+            <a href="mailto:info@racingrapids.example">info@racingrapids.example</a>
+        </address>
+
+        <div class="contact-layout">
+            <iframe class="contact-map"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4669.208479278547!2d-109.55795567037607!3d38.566929210902614!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8747e1f187dcda6b%3A0x86767566574dfd60!2sWild%20West%20Voyages!5e1!3m2!1sen!2sus!4v1796928091047!5m2!1sen!2sus"
+              width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </iframe>
+
+            <form class="contact-form" method="post">
+                <label for="contact-name">Name</label>
+                <input type="text" id="contact-name" name="name" autocomplete="name" required>
+
+                <label for="contact-email">Email</label>
+                <input type="email" id="contact-email" name="email" autocomplete="email" required>
+
+                <fieldset>
+                    <legend>Message Purpose</legend>
+
+                    <label>
+                        <input type="radio" name="purpose" value="general" required>
+                        General Inquiry
+                    </label>
+
+                    <label>
+                        <input type="radio" name="purpose" value="reservation">
+                        Reservation Question
+                    </label>
+
+                    <label>
+                        <input type="radio" name="purpose" value="website">
+                        Website Suggestion
+                    </label>
+                </fieldset>
+
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" rows="5" required></textarea>
+
+                <label>
+                    <input type="checkbox" name="newsletter" value="yes">
+                    Please subscribe me to the monthly newsletter
+                </label>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+
+        <section class="contact-team">
+            <h2>Meet Our Team</h2>
+            <div class="employee-grid">
+                <figure>
+                    <img src="images/rafting employee 1.jpeg" alt="Racing Rapids lead river guide">
+                    <figcaption>Lead River Guide</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/rafting employee 2.jpeg"
+                      alt="Racing Rapids reservations coordinator">
+                    <figcaption>Reservations Coordinator</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/rafting employee 3.jpeg"
+                      alt="Racing Rapids operations manager">
+                    <figcaption>Operations Manager</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+
+    <footer>
+        <p>© 2026 Racing Rapids | Brantley McKnight</p>
+        <nav class="socialmedia" aria-label="Social media">
+            <a href="https://www.facebook.com/">
+                <img src="images/facebook.svg" alt="Facebook" width="32">
+            </a>
+            <a href="https://www.youtube.com/">
+                <img src="images/youtube.svg" alt="Youtube" width="32">
+            </a>
+            <a href="https://www.instagram.com/">
+                <img src="images/instagram.svg" alt="Instagram" width="32">
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>
