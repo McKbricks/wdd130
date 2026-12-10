@@ -289,3 +289,75 @@ footer .socialmedia {
         grid-template-columns: 1fr;
     }
 }
+
+.trips-page {
+    padding: 24px 16px;
+}
+
+.trips-page h1,
+.trips-page .trips-cta {
+    text-align: center;
+}
+
+.trips-page .trips-cta a {
+    display: inline-block;
+    padding: 10px 16px;
+    background-color: var(--primary-color);
+    color: var(--accent2-color);
+    font-weight: bold;
+}
+
+.trip-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.trip-grid article {
+    margin: 0;
+    padding: 12px;
+    background-color: var(--secondary-color);
+}
+
+.trip-grid img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    margin-bottom: 12px;
+}
+
+.trip-grid p {
+    margin: 8px 0 0;
+    padding: 0;
+}
+
+.trips-comparison table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.trips-comparison caption {
+    padding: 8px 0;
+    text-align: left;
+}
+
+.trips-comparison th,
+.trips-comparison td {
+    padding: 8px;
+    border: 1px solid var(--accent1-color);
+    overflow-wrap: anywhere;
+}
+
+.trips-comparison thead {
+    background-color: var(--accent1-color);
+    color: var(--accent2-color);
+}
+
+@media (max-width: 640px) {
+    .trip-grid {
+        grid-template-columns: 1fr;
+    }
+}
